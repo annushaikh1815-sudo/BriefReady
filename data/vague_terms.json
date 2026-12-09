@@ -1,0 +1,27 @@
+{
+  "_comment": "Team-maintained word lists. Edit freely: the rule engine reads these at start-up.",
+  "design": [
+    "modern", "simple", "clean", "nice", "beautiful", "attractive", "user-friendly",
+    "professional", "unique", "creative", "minimal", "minimalist", "premium", "sleek",
+    "stylish", "classy", "elegant", "good-looking", "eye-catching", "catchy", "trendy",
+    "fresh", "cute", "warm", "fun", "cool", "playful", "bold", "vibrant", "colourful",
+    "colorful", "easy to use", "not too corporate"
+  ],
+  "deadline": [
+    "asap", "as soon as possible", "urgent", "urgently", "immediately", "right away",
+    "soon", "jaldi chahiye", "jaldi"
+  ],
+  "budget": [
+    "low budget", "tight budget", "small budget", "limited budget", "budget is low",
+    "budget is tight", "budget is limited", "cheap", "affordable"
+  ],
+  "risk": [
+    {"id": "etc", "pattern": "\\betc\\.?", "question": "You wrote \"{q}\". What exactly is included in that list?", "example": "e.g. list every item you have in mind"},
+    {"id": "andsoon", "pattern": "\\band so on\\b", "question": "You wrote \"{q}\". What else is included?", "example": "e.g. list the remaining items"},
+    {"id": "brand", "pattern": "\\blike\\s+(?:amazon|netflix|uber|airbnb|flipkart|zomato|swiggy|facebook|instagram|tiktok|youtube|olx|paytm|myntra|whatsapp|google|apple|spotify|byju'?s)\\b", "question": "You wrote \"{q}\". Which parts of that site do you want, and which do you not?", "example": "e.g. 'the product search and cart, but not the seller dashboard'"},
+    {"id": "smallchange", "pattern": "\\bjust a (?:small|quick|minor|little) (?:change|tweak|fix|thing|addition)\\b", "question": "You wrote \"{q}\". What exactly is the change?", "example": "describe the change in one sentence"},
+    {"id": "unlimited", "pattern": "\\bunlimited\\b", "question": "You wrote \"{q}\". What limit is realistic (for example, how many)?", "example": "e.g. up to 500 products"},
+    {"id": "quick", "pattern": "\\bquick(?:ly)?\\b", "question": "You wrote \"{q}\". How fast do you need it, in days or weeks?", "example": "e.g. within 3 weeks"},
+    {"id": "whatever", "pattern": "\\bwhatever you (?:think|like|feel|prefer)\\b", "question": "You wrote \"{q}\". Are there any must-haves or things to avoid?", "example": "e.g. must use blue, avoid pop-ups"}
+  ]
+}

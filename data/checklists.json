@@ -1,0 +1,173 @@
+{
+  "_comment": "Per-project-type questions and 'commonly forgotten items'. Team-maintained, not model-invented.",
+  "website": {
+    "label": "Website",
+    "noun": "website",
+    "scope_q": "Which pages and features must the first version include?",
+    "scope_ex": "e.g. Home, Products, Cart, About, Contact",
+    "deadline_q": "What date must the website be live?",
+    "resp_q": "Who will provide the product photos and text?",
+    "resp_ex": "e.g. I send photos, you write the text",
+    "dod_q": "How will we agree the website is complete?",
+    "dod_ex": "e.g. You test it on phone and laptop and approve it in writing",
+    "design_q": "Which example websites match the look you want?",
+    "design_ex": "e.g. send 2 or 3 links you like",
+    "platform_q": "Do you want a particular platform or technology?",
+    "platform_ex": "e.g. WordPress, Shopify, or no preference",
+    "forgotten": [
+      {"id": "hosting", "label": "Hosting", "keywords": ["hosting", "host it", "server"], "reason": "Someone must set up and pay for the server.", "question": "Who will arrange and pay for hosting?"},
+      {"id": "domain", "label": "Domain name", "keywords": ["domain", ".com", ".in", "url"], "reason": "The web address must be bought and connected.", "question": "Do you already own a domain name?"},
+      {"id": "admin", "label": "Admin panel", "keywords": ["admin", "cms", "update it myself", "manage products"], "reason": "Without it, every text or price change needs a developer.", "question": "Do you want to update content yourself?"},
+      {"id": "mobile", "label": "Mobile-friendly layout", "keywords": ["mobile friendly", "mobile-friendly", "responsive", "phone"], "reason": "Most visitors use phones.", "question": "Should the site work well on phones?"},
+      {"id": "legal", "label": "Legal pages", "keywords": ["privacy policy", "terms", "refund policy", "legal"], "reason": "Privacy policy and terms are often required, especially with payments.", "question": "Who will supply the privacy policy and terms text?"},
+      {"id": "revisions", "label": "Revision rounds", "keywords": ["revision", "revisions", "changes after", "rounds of"], "reason": "Unlimited changes are a common source of disputes.", "question": "How many rounds of changes are included?"},
+      {"id": "seo", "label": "SEO and analytics", "keywords": ["seo", "analytics", "google search"], "reason": "Needed if you want visitors from search or want to track them.", "question": "Do you need basic SEO and visitor analytics?"},
+      {"id": "handover", "label": "Handover of files and logins", "keywords": ["source files", "source code", "handover", "hand over", "login details"], "reason": "You should know what you receive at the end.", "question": "What should be handed over at the end (code, logins, files)?"}
+    ]
+  },
+  "app": {
+    "label": "Mobile app",
+    "noun": "app",
+    "scope_q": "Which screens and features must the first version include?",
+    "scope_ex": "e.g. Login, Home, Booking, Profile",
+    "deadline_q": "What date must the app be released?",
+    "resp_q": "Who will provide the logo, text and images?",
+    "resp_ex": "e.g. I send the logo, you write the text",
+    "dod_q": "How will we agree the app is complete?",
+    "dod_ex": "e.g. It runs on your phone and passes a checklist you approve",
+    "design_q": "Which existing apps do you like the look of?",
+    "design_ex": "e.g. send names or screenshots",
+    "platform_q": "Should the app work on Android, iOS, or both?",
+    "platform_ex": "e.g. Android first, iOS later",
+    "forgotten": [
+      {"id": "stores", "label": "Store accounts", "keywords": ["play store", "app store", "developer account"], "reason": "Publishing needs developer accounts, and Apple and Google charge fees.", "question": "Who will create and pay for the store developer accounts?"},
+      {"id": "backend", "label": "Server / back end", "keywords": ["backend", "back end", "server", "api", "database"], "reason": "Most apps need a server for data and logins.", "question": "Is there an existing server or data source, or do we build one?"},
+      {"id": "notifications", "label": "Push notifications", "keywords": ["notification"], "reason": "Often assumed but needs extra setup.", "question": "Do you need push notifications?"},
+      {"id": "legal", "label": "Privacy policy", "keywords": ["privacy policy", "terms"], "reason": "Stores require a privacy policy.", "question": "Who will supply the privacy policy?"},
+      {"id": "revisions", "label": "Revision rounds", "keywords": ["revision", "revisions", "rounds of"], "reason": "Unlimited changes are a common source of disputes.", "question": "How many rounds of changes are included?"},
+      {"id": "handover", "label": "Source code handover", "keywords": ["source code", "handover", "hand over"], "reason": "You should know what you receive at the end.", "question": "Do you need the source code and accounts handed over?"}
+    ]
+  },
+  "branding": {
+    "label": "Logo / branding",
+    "noun": "design",
+    "scope_q": "What should the final package include?",
+    "scope_ex": "e.g. logo in 3 versions, colour palette, fonts, social media sizes",
+    "deadline_q": "What date do you need the final files?",
+    "resp_q": "Who provides the business name, tagline and reference material?",
+    "resp_ex": "e.g. I send the name and 3 reference logos",
+    "dod_q": "How will we agree the design is final?",
+    "dod_ex": "e.g. You approve one concept in writing after at most 2 revisions",
+    "design_q": "Which logos or brands do you like, and which do you dislike?",
+    "design_ex": "e.g. send 2 or 3 examples",
+    "platform_q": "Where will the design be used?",
+    "platform_ex": "e.g. shop sign, packaging, Instagram",
+    "forgotten": [
+      {"id": "formats", "label": "File formats", "keywords": ["png", "svg", "pdf", "vector", "file format"], "reason": "Printers and websites need different formats.", "question": "Which file formats do you need?"},
+      {"id": "concepts", "label": "Number of concepts", "keywords": ["options", "concepts", "variations"], "reason": "Sets how much work the first round includes.", "question": "How many initial concepts should be presented?"},
+      {"id": "revisions", "label": "Revision rounds", "keywords": ["revision", "revisions", "rounds of"], "reason": "Unlimited changes are a common source of disputes.", "question": "How many rounds of changes are included?"},
+      {"id": "rights", "label": "Usage rights", "keywords": ["copyright", "rights", "ownership"], "reason": "Who owns the final design must be clear.", "question": "Do you need full ownership of the final design?"},
+      {"id": "fonts", "label": "Font and image licences", "keywords": ["font", "licence", "license", "stock"], "reason": "Some fonts and images are not free for commercial use.", "question": "Are paid fonts or stock images acceptable?"}
+    ]
+  },
+  "video": {
+    "label": "Video",
+    "noun": "video",
+    "scope_q": "How long should the video be and what must it show?",
+    "scope_ex": "e.g. 60 seconds, product demo plus customer testimonial",
+    "deadline_q": "What date do you need the final video?",
+    "resp_q": "Who provides the footage, script, logo and music?",
+    "resp_ex": "e.g. I send footage, you write the script",
+    "dod_q": "How will we agree the video is final?",
+    "dod_ex": "e.g. You approve after at most 2 rounds of changes",
+    "design_q": "Which existing videos match the style you want?",
+    "design_ex": "e.g. send 2 or 3 links",
+    "platform_q": "Where will the video be shown?",
+    "platform_ex": "e.g. YouTube, Instagram Reels, shop screen",
+    "forgotten": [
+      {"id": "script", "label": "Script", "keywords": ["script", "storyboard"], "reason": "Someone must write and approve it.", "question": "Who writes and approves the script?"},
+      {"id": "format", "label": "Format and resolution", "keywords": ["1080", "4k", "vertical", "horizontal", "aspect"], "reason": "Reels and YouTube need different shapes.", "question": "Which format (vertical, horizontal) and quality?"},
+      {"id": "music", "label": "Music and voice-over licences", "keywords": ["music", "voice", "voiceover", "licence", "license"], "reason": "Music must be licensed for commercial use.", "question": "Who provides licensed music and voice-over?"},
+      {"id": "revisions", "label": "Revision rounds", "keywords": ["revision", "revisions", "rounds of"], "reason": "Unlimited changes are a common source of disputes.", "question": "How many rounds of changes are included?"},
+      {"id": "source", "label": "Source files", "keywords": ["source files", "project files", "raw footage"], "reason": "You should know what you receive at the end.", "question": "Do you need the editable project files?"}
+    ]
+  },
+  "marketing": {
+    "label": "Marketing",
+    "noun": "campaign",
+    "scope_q": "Which channels and activities are included?",
+    "scope_ex": "e.g. Instagram posts, Google ads, email newsletter",
+    "deadline_q": "When must the campaign start and end?",
+    "resp_q": "Who provides the content, images and access to accounts?",
+    "resp_ex": "e.g. I share account access, you create posts",
+    "dod_q": "How will we measure that the campaign worked?",
+    "dod_ex": "e.g. 500 new followers or 50 enquiries in a month",
+    "design_q": "Which campaigns do you like?",
+    "design_ex": "e.g. send 2 or 3 examples",
+    "platform_q": "Which platforms should be used?",
+    "platform_ex": "e.g. Instagram, Google, WhatsApp",
+    "forgotten": [
+      {"id": "audience", "label": "Target audience", "keywords": ["audience", "target", "customers aged"], "reason": "Everything else depends on who you want to reach.", "question": "Who exactly do you want to reach?"},
+      {"id": "adbudget", "label": "Ad spend", "keywords": ["ad spend", "ad budget", "ads budget"], "reason": "Management fee and ad spend are different costs.", "question": "What monthly ad spend do you plan, separate from our fee?"},
+      {"id": "reporting", "label": "Reporting", "keywords": ["report", "reporting"], "reason": "Sets how results are shared.", "question": "How often do you want a results report?"},
+      {"id": "access", "label": "Account access", "keywords": ["access", "password", "admin rights"], "reason": "Work cannot start without it.", "question": "Who gives access to your accounts?"}
+    ]
+  },
+  "data_ai": {
+    "label": "Data / AI",
+    "noun": "solution",
+    "scope_q": "What exactly should it do, and what should it not do?",
+    "scope_ex": "e.g. answer FAQs about opening hours and prices only",
+    "deadline_q": "What date must it be ready?",
+    "resp_q": "Who provides the data and the content it should use?",
+    "resp_ex": "e.g. I send 200 past customer questions",
+    "dod_q": "How will we agree it works well enough?",
+    "dod_ex": "e.g. It answers 9 of 10 test questions correctly",
+    "design_q": "Which existing tools do you like?",
+    "design_ex": "e.g. send names or screenshots",
+    "platform_q": "Where should it run?",
+    "platform_ex": "e.g. on our website, WhatsApp, internal only",
+    "forgotten": [
+      {"id": "data", "label": "Data source and access", "keywords": ["data", "dataset", "database"], "reason": "Quality depends on the data supplied.", "question": "Where does the data come from and who gives access?"},
+      {"id": "privacy", "label": "Privacy of customer data", "keywords": ["privacy", "personal data", "gdpr"], "reason": "Personal data needs careful handling.", "question": "Does it use personal or sensitive data?"},
+      {"id": "accuracy", "label": "Accuracy target", "keywords": ["accuracy", "correct", "error rate"], "reason": "Defines what counts as good enough.", "question": "What accuracy or error rate is acceptable?"},
+      {"id": "maintenance", "label": "Maintenance", "keywords": ["maintenance", "support", "updates"], "reason": "Models and data change over time.", "question": "Who maintains it after launch?"}
+    ]
+  },
+  "general": {
+    "label": "Project",
+    "noun": "project",
+    "scope_q": "What exactly should be included in the first version?",
+    "scope_ex": "e.g. list the 3 to 5 most important things",
+    "deadline_q": "What date must it be ready?",
+    "resp_q": "Who will provide the content and materials?",
+    "resp_ex": "e.g. I send the materials, you prepare the rest",
+    "dod_q": "How will we agree it is complete?",
+    "dod_ex": "e.g. You review it and approve in writing",
+    "design_q": "Are there examples of the look you want?",
+    "design_ex": "e.g. send 2 or 3 links or images",
+    "platform_q": "Where will it be used or run?",
+    "platform_ex": "e.g. web, phone, print",
+    "forgotten": [
+      {"id": "revisions", "label": "Revision rounds", "keywords": ["revision", "revisions", "rounds of"], "reason": "Unlimited changes are a common source of disputes.", "question": "How many rounds of changes are included?"},
+      {"id": "handover", "label": "Handover of files", "keywords": ["source files", "handover", "hand over"], "reason": "You should know what you receive at the end.", "question": "What should be handed over at the end?"},
+      {"id": "ownership", "label": "Ownership and licences", "keywords": ["copyright", "licence", "license", "ownership"], "reason": "Who owns the result must be clear.", "question": "Who owns the final result?"}
+    ]
+  },
+  "ecommerce_extra": [
+    {"id": "refund", "label": "Refund and return policy", "keywords": ["refund", "return policy", "returns"], "reason": "Customers expect it, and it is often required for payments.", "question": "What is your refund and return policy?"},
+    {"id": "shipping", "label": "Shipping and delivery", "keywords": ["shipping", "delivery charges", "courier"], "reason": "Costs and partners must be decided.", "question": "How will orders be shipped and how are charges set?"},
+    {"id": "tax", "label": "Tax and invoices", "keywords": ["gst", "tax", "invoice"], "reason": "Shops usually need correct tax invoices.", "question": "Do you need GST or tax invoices?"}
+  ],
+  "suggestions": {
+    "deadline": ["In about 2 weeks", "In about 1 month", "I will give a fixed date soon"],
+    "scope": ["Only the essentials for a first version", "I will list the pages and features today"],
+    "payment_methods": ["UPI and cards", "UPI, cards and cash on delivery"],
+    "responsibilities": ["I will send the photos and text", "You prepare the content and I approve it"],
+    "definition_of_done": ["I test it and approve it in writing", "It is done when the agreed checklist is complete"],
+    "design": ["Clean and simple, like the examples I will send", "You propose two styles and I choose"],
+    "budget": ["I will share a budget range today", "Please suggest options at different prices"],
+    "platform": ["No preference, you choose", "Use whatever is cheapest to maintain"],
+    "default": ["I am not sure yet, please suggest options", "Let us discuss this on a short call"]
+  }
+}

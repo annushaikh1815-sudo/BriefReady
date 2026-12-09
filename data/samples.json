@@ -1,0 +1,22 @@
+{
+  "samples": [
+    {"id": "ecommerce", "title": "Online clothing shop (the main demo)",
+     "text": "I want an online shopping website for my clothing business. It should look modern, have customer login and product browsing, and should be completed ASAP. I also want customers to make payments."},
+    {"id": "app", "title": "Gym mobile app",
+     "text": "hi bro, need an app for my gym. members should be able to book classes and see their workout plan. android first, then iOS. budget around Rs 80,000. want it launched before 1 March. I will give the logo and class timings. maybe push notifications too"},
+    {"id": "logo", "title": "Logo for a bakery",
+     "text": "Need a logo for my bakery 'Sweet Crumbs'. Should look cute and warm, not too corporate. 2-3 options please. Delivery in 10 days. Budget is low."},
+    {"id": "chat", "title": "Messy WhatsApp-style chat",
+     "text": "[10:42] Rahul: bhai website banana hai for my coaching institute\n[10:43] Rahul: students ko login milna chahiye and they can see class videos\n[10:43] Rahul: also payment for fees online\n[10:45] Rahul: design nice hona chahiye like byju's lol\n[10:46] Rahul: need it quick, exam season starts soon\n[10:46] Rahul: no need for app for now"},
+    {"id": "hinglish", "title": "Mixed Hindi-English message",
+     "text": "Mujhe ek simple website chahiye for my salon, booking feature ke saath, jaldi chahiye."},
+    {"id": "conflict", "title": "A request that contradicts itself",
+     "text": "Make a simple one-page site with a dashboard, user accounts, blog and 10 pages."}
+  ],
+  "demo": [
+    {"id": "reply", "title": "Demo client reply",
+     "text": "Please launch by 15 January. Customers should pay by UPI and card. I will send product photos, you write the text."},
+    {"id": "change", "title": "Demo change after approval",
+     "text": "Add order tracking and remove customer login."}
+  ]
+}

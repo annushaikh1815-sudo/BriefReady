@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Please confirm your project brief · BriefReady</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script>try{var t=localStorage.getItem('br_theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<div class="wrap so-wrap" id="root" data-token="{{ token }}">
+  <div class="card pad"><div class="skel" style="width:70%"></div><div class="skel" style="width:90%"></div></div>
+</div>
+<script src="{{ url_for('static', filename='signoff.js') }}" defer></script>
+</body>
+</html>

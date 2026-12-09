@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BriefReady · Turn a vague client request into a brief you can prove</title>
+<meta name="description" content="BriefReady turns a vague client message into a Proof-Carrying Brief: every confirmed point has a verified quote, every gap becomes a question, every change is flagged.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%233b4fd8'/%3E%3Cpath d='M9 17l5 5 9-11' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script>try{var t=localStorage.getItem('br_theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in">
+  <button class="logo" id="goHome" aria-label="BriefReady home"><span class="logo-mark" aria-hidden="true">✓</span>BriefReady</button>
+  <span class="tag">No proof, no promise.</span>
+  <nav class="top-actions" aria-label="Main actions">
+    <button class="btn sm primary" id="btnDemo" aria-label="Run the guided demo" title="Run the guided 3-minute demo">▶ <span class="lbl">Demo</span></button>
+    <button class="btn sm" id="btnVerify" aria-label="Verifier test" title="Prove that an invented quote is rejected">🛡 <span class="lbl">Verifier test</span></button>
+    <button class="btn sm" id="btnLab" aria-label="Evidence Lab" title="Evidence Lab: only real recorded numbers">📊 <span class="lbl">Evidence Lab</span></button>
+    <button class="btn sm" id="btnAbout" title="About and limits">ℹ️ <span class="lbl">About</span></button>
+    <button class="btn sm icon-btn" id="btnTheme" aria-label="Switch light or dark theme">🌓</button>
+  </nav>
+</div></header>
+
+<main id="main" tabindex="-1">
+  <div class="banner" id="privacy" role="note">
+    <span aria-hidden="true">🔒</span>
+    <span id="privacyText">Your text is saved so you can come back to it, and only your browser can open it. If you switch on the AI service, the text is also sent to that service, so please remove personal details first.</span>
+    <button id="privacyClose" aria-label="Dismiss this notice">OK</button>
+  </div>
+
+  <section id="home" aria-labelledby="homeH">
+    <div class="hero">
+      <h1 id="homeH">Turn a vague client message into a <span class="accent">brief you can prove</span></h1>
+      <p>Paste what the client sent. BriefReady shows what is confirmed, what is unclear and what is missing, with the client's own words as proof.</p>
+    </div>
+    <div class="paste card pad">
+      <label for="pasteBox" class="sr">Paste the client's message here</label>
+      <textarea id="pasteBox" class="big" placeholder="Paste the client's message here, for example: &quot;I want an online shopping website for my clothing business. It should look modern and be completed ASAP.&quot;" aria-describedby="pasteHelp"></textarea>
+      <div id="pasteHelp" class="row small muted" style="margin-top:6px"><span id="charCount">0 characters</span><span class="grow"></span><span>Tip: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> to analyse</span></div>
+      <div id="redactBox" class="warnbox hide" role="alert"></div>
+      <p class="small muted" style="margin-top:10px">No message handy? Try an example:</p>
+      <div class="chips" id="sampleChips"></div>
+      <div class="row" style="margin-top:6px">
+        <button class="btn primary big" id="btnAnalyze">Analyse request</button>
+        <button class="btn ghost" id="btnClear">Clear</button>
+        <label class="row small muted" id="aiToggleWrap" style="margin-left:auto"><input type="checkbox" id="useAi"> Use AI service</label>
+      </div>
+      <div id="homeErr" class="errbox hide" role="alert"></div>
+    </div>
+    <div class="card pad proofpanel" role="region" aria-label="See the proof in 30 seconds">
+      <div><b>See it work in 30 seconds</b><span class="small muted">No typing needed. Each button opens a ready-made example.</span></div>
+      <div class="row">
+        <button class="btn primary" id="homeDemo">▶ Run guided demo</button>
+        <button class="btn" id="homeVerify">🛡 Test: invented quote is rejected</button>
+        <button class="btn" id="homeLab">📊 Evidence Lab</button>
+      </div>
+    </div>
+    <div class="how">
+      <div class="card"><b>1 · Proof</b><span class="small muted">Every confirmed point carries a quote that code (not AI) found in the original text.</span></div>
+      <div class="card"><b>2 · Questions</b><span class="small muted">Every gap becomes a short question with an example answer you can send to the client.</span></div>
+      <div class="card"><b>3 · Change alerts</b><span class="small muted">After you approve, new requests are flagged as Added, Changed or Removed.</span></div>
+    </div>
+    <div class="recent hide" id="recent"><h3>Continue where you left off</h3><div id="recentList"></div></div>
+  </section>
+
+  <section id="progress" class="card progress hide" aria-live="polite" aria-label="Analysing">
+    <h2 style="margin-bottom:12px">Analysing your request…</h2>
+    <div class="steps" id="progSteps"></div>
+    <div class="skel" style="width:90%"></div><div class="skel" style="width:75%"></div><div class="skel" style="width:82%"></div>
+  </section>
+
+  <section id="project" class="hide" aria-label="Project review"></section>
+</main>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div id="dock"></div>
+<div id="modalRoot"></div>
+<footer class="footer">BriefReady · built for a hackathon · quote checking proves the wording exists, not that it was understood. <a href="#" id="footAbout">Known limits</a></footer>
+
+<script src="{{ url_for('static', filename='app.js') }}" defer></script>
+<script>window.BR_AI = {{ 'true' if ai_on else 'false' }};</script>
+</body>
+</html>

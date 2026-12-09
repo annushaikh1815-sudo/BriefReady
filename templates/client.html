@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A few quick questions · BriefReady</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<style>
+body{background:var(--bg)}
+.wrap{max-width:640px;margin:0 auto;padding:18px 16px 60px}
+.cq{padding:16px;margin-bottom:14px}
+.cq h3{font-size:18px;margin-bottom:4px}
+.cq .ex{color:var(--muted);font-size:14px;margin-bottom:8px}
+.sug{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.big-in{width:100%;min-height:90px;border:1.5px solid var(--line);border-radius:12px;padding:12px;background:var(--surface);font-size:17px}
+.big-in:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.done{text-align:center;padding:40px 16px}
+.done .tick{font-size:56px}
+.progressline{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;font-weight:600}
+</style>
+<script>try{var t=localStorage.getItem('br_theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<div class="wrap" id="root" data-token="{{ token }}">
+  <div class="card pad"><div class="skel" style="width:70%"></div><div class="skel" style="width:90%"></div></div>
+</div>
+<script src="{{ url_for('static', filename='client.js') }}" defer></script>
+</body>
+</html>
